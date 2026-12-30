@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOW — Wedding Photography Website Template</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top" id="brandName"></a>
+  <nav class="main-nav">
+    <a href="#stories" data-i18n="navStories"></a>
+    <a href="#about" data-i18n="navAbout"></a>
+    <a href="#packages" data-i18n="navPackages"></a>
+    <a href="#faq" data-i18n="navFaq"></a>
+    <a href="#contact" data-i18n="navContact"></a>
+  </nav>
+  <div class="lang-switch">
+    <button type="button" data-lang="en">EN</button>
+    <span>|</span>
+    <button type="button" data-lang="fr">FR</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-photo">
+    <img id="heroPhoto" src="" alt="">
+  </div>
+  <div class="hero-content">
+    <h1 class="hero-name" id="heroName"></h1>
+    <p class="hero-line" id="heroLine"></p>
+  </div>
+  <p class="hero-scroll"><span data-i18n="scroll"></span></p>
+</section>
+<section class="manifesto reveal">
+  <p class="manifesto-line" data-i18n="manifesto"></p>
+</section>
+
+<section class="stories" id="stories">
+  <div class="section-head reveal">
+    <p class="section-kicker" data-i18n="storiesTitle"></p>
+    <h2 class="section-title" data-i18n="storiesHeading"></h2>
+  </div>
+  <div class="stories-layout">
+    <aside class="story-index" id="storyIndex"></aside>
+    <div class="story-feed" id="storyFeed"></div>
+  </div>
+</section>
+<section class="band">
+  <img id="bandPhoto" src="" alt="">
+  <p class="band-line" data-i18n="bandLine"></p>
+</section>
+
+<section class="about" id="about">
+  <div class="about-photo reveal">
+    <img id="aboutPhoto" src="" alt="">
+  </div>
+  <div class="about-text reveal">
+    <p class="section-kicker" data-i18n="aboutLabel"></p>
+    <h2 class="about-heading" id="aboutHeading"></h2>
+    <p class="about-body" id="aboutBody"></p>
+    <p class="about-signature" id="aboutSignature"></p>
+  </div>
+</section>
+
+<section class="packages" id="packages">
+  <div class="section-head reveal">
+    <p class="section-kicker" data-i18n="packagesTitle"></p>
+    <h2 class="section-title" data-i18n="packagesHeading"></h2>
+  </div>
+  <div class="package-list" id="packageList"></div>
+</section>
+
+<section class="kind-words">
+  <div class="section-head reveal">
+    <p class="section-kicker light" data-i18n="kindWordsTitle"></p>
+  </div>
+  <div class="word-list" id="wordList"></div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="section-head reveal">
+    <p class="section-kicker" data-i18n="faqTitle"></p>
+    <h2 class="section-title" data-i18n="faqHeading"></h2>
+  </div>
+  <div class="faq-list" id="faqList"></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-head reveal">
+    <p class="section-kicker" data-i18n="contactTitle"></p>
+    <h2 class="section-title" data-i18n="contactHeading"></h2>
+  </div>
+  <form class="contact-form reveal" id="contactForm" novalidate>
+    <div class="form-row">
+      <label>
+        <span data-i18n="formNames"></span>
+        <input type="text" id="fieldNames" autocomplete="name">
+      </label>
+      <label>
+        <span data-i18n="formEmail"></span>
+        <input type="email" id="fieldEmail" autocomplete="email">
+      </label>
+    </div>
+    <div class="form-row">
+      <label>
+        <span data-i18n="formDate"></span>
+        <input type="text" id="fieldDate">
+      </label>
+      <label>
+        <span data-i18n="formVenue"></span>
+        <input type="text" id="fieldVenue">
+      </label>
+    </div>
+    <label>
+      <span data-i18n="formMessage"></span>
+      <textarea id="fieldMessage" rows="4"></textarea>
+    </label>
+    <p class="form-feedback" id="formFeedback"></p>
+    <button type="submit" class="form-send"><span data-i18n="formSend"></span></button>
+    <p class="form-note" data-i18n="formNote"></p>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <p class="footer-name" id="footerName"></p>
+  <p class="footer-role" id="footerRole"></p>
+  <p class="footer-credit">VOW — a website template by ALVOR</p>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button type="button" class="lightbox-close" id="lightboxClose">×</button>
+  <button type="button" class="lightbox-prev" id="lightboxPrev">‹</button>
+  <figure class="lightbox-figure">
+    <img id="lightboxImage" src="" alt="">
+    <figcaption class="lightbox-bar">
+      <span id="lightboxCaption"></span>
+      <span id="lightboxCounter"></span>
+    </figcaption>
+  </figure>
+  <button type="button" class="lightbox-next" id="lightboxNext">›</button>
+</div>
+<button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
